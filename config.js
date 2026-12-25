@@ -19,7 +19,7 @@
 
   var DEFAULT_CONFIG = {
     // --- Personalization ---
-    recipientName: "My Friend",
+    recipientName: "Sweetiepie",
     senderName: "Sam",
     headline: "Merry Christmas",
     message:
